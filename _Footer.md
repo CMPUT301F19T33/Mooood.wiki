@@ -1,0 +1,1 @@
+Note: If UML details are hard to decipher, view pdf here: (https://github.com/CMPUT301F19T33/Mooood/blob/master/doc/UML.pdf)
