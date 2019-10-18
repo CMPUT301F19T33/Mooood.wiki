@@ -16,7 +16,7 @@ Determines if the user is alone, with 2 or more people, or with a crowd when the
 The person who is currently logged in the app.
 
 ###  User Moods
-Refers to the mood history of User.
+Refers to the mood history of user.
 
 ###  Feed 
 Refers to a list of the recent mood of each Moooder that user follows. May also be called "Feed Moods".
