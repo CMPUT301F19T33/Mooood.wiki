@@ -6,4 +6,4 @@
 * [Glossary](https://github.com/CMPUT301F19T33/Mooood/wiki/Glossary)
 
 ## Project 3 Deliverables
-* [Object Oriented Analysis](https://github.com/CMPUT301F19T33/Mooood/wiki/Object-Oriented-Analysis-v2)
+* [Object Oriented Analysis v2](https://github.com/CMPUT301F19T33/Mooood/wiki/Object-Oriented-Analysis-v2)
