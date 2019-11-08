@@ -4,3 +4,5 @@
 * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F19T33/Mooood/wiki/UI-Mockups-and-Storyboard-Sequences)
 * [Object Oriented Analysis](https://github.com/CMPUT301F19T33/Mooood/wiki/Object-Oriented-Analysis)
 * [Glossary](https://github.com/CMPUT301F19T33/Mooood/wiki/Glossary)
+
+##Project 3 Deliverables
