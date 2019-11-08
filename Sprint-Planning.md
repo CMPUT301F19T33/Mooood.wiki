@@ -1,1 +1,1 @@
-*[Link to Plan] (https://docs.google.com/document/d/1btETFtMRaQ0dkzMGzpgnW125iBeg44qPv8eOSLgwRZQ/edit)
+* [Link to Plan] (https://docs.google.com/document/d/1btETFtMRaQ0dkzMGzpgnW125iBeg44qPv8eOSLgwRZQ/edit)
