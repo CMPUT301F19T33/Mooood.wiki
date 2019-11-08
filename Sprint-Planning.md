@@ -1,1 +1,1 @@
-* [Link to Plan] (https://docs.google.com/document/d/1btETFtMRaQ0dkzMGzpgnW125iBeg44qPv8eOSLgwRZQ/edit)
+* [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F19T33/Mooood/wiki/UI-Mockups-and-Storyboard-Sequences)
