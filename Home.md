@@ -12,7 +12,7 @@
 
 
 ## Project 4 Deliverables
-* [User Interface Mockups and Storyboards](https://github.com/CMPUT301F19T33/Mooood/wiki/User-Interface-Mockups-and-Storyboards-v2)
+* [UI Mockups and Storyboard Sequences v2](https://github.com/CMPUT301F19T33/Mooood/wiki/User-Interface-Mockups-and-Storyboards-v2)
 * [Object Oriented Analysis v3](https://www.lucidchart.com/documents/edit/299b9ad0-7585-4084-a4ea-cd31883f4d60/0_0?shared=true&existing=1&token=7152570005a3df445b23a2b5731462f7333e0718-eml%3Dahaammed%2540ualberta.ca%26ts%3D1575056447671%26uid%3D138302603&docId=299b9ad0-7585-4084-a4ea-cd31883f4d60)
 * [lucid chart link](https://www.lucidchart.com/invitations/accept/5eda6c00-e29d-42e3-bd25-c5225c5645d5)
 * [Glossary v3](https://github.com/CMPUT301F19T33/Mooood/wiki/Glossary-v2)
