@@ -52,7 +52,7 @@ As a participant, I want to see a map of the mood events (showing their emotiona
 *US 03.01.01*
 As a user, I want a profile with a unique username.
 
-`TRIVIAL`
+## TRIVIAL
 *US 01.02.01*
 As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
 
