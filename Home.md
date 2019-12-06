@@ -17,3 +17,4 @@
 * [lucid chart link](https://www.lucidchart.com/invitations/accept/5eda6c00-e29d-42e3-bd25-c5225c5645d5)
 * [Glossary v3](https://github.com/CMPUT301F19T33/Mooood/wiki/Glossary-v2)
 * [Sprint Planning](https://github.com/CMPUT301F19T33/Mooood/wiki/Sprint-Planning)
+* [Test Case Association](https://github.com/CMPUT301F19T33/Mooood/wiki/Test-Cases-Association)
