@@ -43,3 +43,18 @@ As a participant, I want to optionally attach my current location to a mood even
 *US 02.01.01*
 As a participant, I want to express the reason why for a mood event using a brief textual
 explanation (no more than 20 characters or 3 words).
+
+## UserMoodMapTest (WARNING: Will fail if your location is not in Edmonton)
+*US 06.02.01*
+As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations).
+
+## UserProfileTest 
+*US 03.01.01*
+As a user, I want a profile with a unique username.
+
+`TRIVIAL`
+*US 01.02.01*
+As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
+
+*US 04.01.01*
+As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).
